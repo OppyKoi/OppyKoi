@@ -5,7 +5,7 @@
 
 ## Sobre
 
-Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada. Antes, atuei na área financeira.
+Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada. Antes, atuei em TI, com automação de processos, e na área financeira.
 
 ## Atuação
 
@@ -17,6 +17,7 @@ Trabalho com gestão e desenvolvimento de produtos digitais, da definição do q
 
 ## Experiência anterior
 
+- **Automação em TI:** automação de planilhas e rotinas de trabalho com Python, para as minhas atividades e as de outros colegas.
 - **Finanças:** SAP FI e conciliação financeira.
 
 ## Processo
