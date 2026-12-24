@@ -1,18 +1,32 @@
-# Maico Ismael
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/capa-escura.svg">
+  <img alt="Maico Ismael. Gestão e desenvolvimento de produtos digitais" src="imagens/capa-clara.svg" width="100%">
+</picture>
 
-Gestão e desenvolvimento de produtos digitais, da ideia à entrega.
+## Sobre
 
-## Como eu trabalho
+Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada.
 
-- **Planejamento:** cada pedido tem objetivo, tarefa e critério de aceite.
-- **Versões pequenas:** construir, testar e só então seguir para a próxima.
-- **Documentação:** decisões, testes e mudanças sempre registrados.
+## Atuação
+
+| Área | O que faço |
+| :--- | :--- |
+| **Gestão de produto** | Requisitos, prioridades, critérios de aceite e acompanhamento das entregas |
+| **Desenvolvimento web** | Aplicações interativas e experiências 3D no navegador |
+| **Qualidade** | Homologação, registro de defeitos e documentação de cada versão |
+
+## Processo
+
+**Planejamento** → **Desenvolvimento** → **Testes** → **Homologação** → **Entrega**
+
+Cada versão só avança depois de testada e aprovada.
 
 ## Tecnologias
 
-![JavaScript](https://img.shields.io/badge/JavaScript-20232a?style=for-the-badge&logo=javascript)
-![Three.js](https://img.shields.io/badge/Three.js-20232a?style=for-the-badge&logo=threedotjs)
-![HTML5](https://img.shields.io/badge/HTML5-20232a?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-20232a?style=for-the-badge&logo=css)
-![Node.js](https://img.shields.io/badge/Node.js-20232a?style=for-the-badge&logo=nodedotjs)
-![Git](https://img.shields.io/badge/Git-20232a?style=for-the-badge&logo=git)
+| Categoria | Ferramentas |
+| :--- | :--- |
+| **ERP** | SAP FI (Contabilidade Financeira) |
+| **Linguagens** | JavaScript, HTML, CSS |
+| **3D na web** | Three.js, WebGL |
+| **Testes** | Node.js, Playwright |
+| **Organização** | Git, GitHub |
