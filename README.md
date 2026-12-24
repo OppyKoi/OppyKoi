@@ -5,12 +5,13 @@
 
 ## Sobre
 
-Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada.
+Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada. Tenho experiência em finanças, com SAP FI e conciliação financeira.
 
 ## Atuação
 
 | Área | O que faço |
 | :--- | :--- |
+| **Finanças** | Experiência com SAP FI e conciliação financeira |
 | **Gestão de produto** | Requisitos, prioridades, critérios de aceite e acompanhamento das entregas |
 | **Desenvolvimento web** | Aplicações interativas e experiências 3D no navegador |
 | **Qualidade** | Homologação, registro de defeitos e documentação de cada versão |
