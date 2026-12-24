@@ -5,7 +5,7 @@
 
 ## Sobre
 
-Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada. Antes, atuei na TI de uma empresa de varejo, com foco em finanças e automação de processos.
+Trabalho com gestão e desenvolvimento de produtos digitais, da definição do que será feito até a entrega testada e documentada. Antes, fui analista de sistemas em uma empresa de varejo, com foco em finanças e automação de processos.
 
 ## Atuação
 
@@ -17,7 +17,7 @@ Trabalho com gestão e desenvolvimento de produtos digitais, da definição do q
 
 ## Experiência anterior
 
-**TI para finanças, em empresa de varejo**
+**Analista de sistemas, TI para finanças, em empresa de varejo**
 
 - SAP FI e conciliação financeira, em conjunto com as equipes terceirizadas que cuidavam das finanças da empresa.
 - Automação de planilhas e rotinas de trabalho com Python, para as minhas atividades e as de outros colegas.
