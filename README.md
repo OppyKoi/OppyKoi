@@ -26,7 +26,7 @@ Cada versão só avança depois de testada e aprovada.
 | Categoria | Ferramentas |
 | :--- | :--- |
 | **ERP** | SAP FI (Contabilidade Financeira) |
-| **Linguagens** | JavaScript, HTML, CSS |
+| **Linguagens** | JavaScript, Python, HTML, CSS |
 | **3D na web** | Three.js, WebGL |
 | **Testes** | Node.js, Playwright |
 | **Organização** | Git, GitHub |
